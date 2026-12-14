@@ -1,0 +1,29 @@
+Mon Dec 14 12:00:28 PM +00 2026
+openjdk version "11.0.33.1" 2026-11-17
+OpenJDK Runtime Environment (build 11.0.33.1+1-post-1ubuntu1-22.04.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 11.0.33.1+1-post-1ubuntu1-22.04.1-Ubuntu, mixed mode, sharing)
+javac 11.0.33.1
+[1mApache Maven 3.6.3[m
+Maven home: /usr/share/maven
+Java version: 11.0.33.1, vendor: Ubuntu, runtime: /usr/lib/jvm/java-11-openjdk-amd64
+Default locale: en_US, platform encoding: UTF-8
+OS name: "linux", version: "6.8.0-149-generic", arch: "amd64", family: "unix"
+Python 3.10.12
+Hadoop 3.4.2
+Source code repository https://github.com/apache/hadoop.git -r 84e8b89ee2ebe6923691205b9e171badde7a495c
+Compiled by ahmarsu on 2025-08-20T10:30Z
+Compiled on platform linux-x86_64
+Compiled with protoc 3.23.4
+From source with checksum fa94c67d4b4be021b9e9515c9b0f7b6
+This command was run using /usr/local/hadoop/hadoop-3.4.2/share/hadoop/common/hadoop-common-3.4.2.jar
+JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64
+HADOOP_HOME=/usr/local/hadoop/hadoop-3.4.2
+7026 DataNode
+7640 NodeManager
+6874 NameNode
+7500 ResourceManager
+7277 SecondaryNameNode
+7997 JobHistoryServer
+8318 Jps
+hdfs://localhost:9000
+1
