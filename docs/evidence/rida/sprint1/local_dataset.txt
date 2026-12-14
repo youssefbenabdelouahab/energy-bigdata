@@ -1,0 +1,15 @@
+Mon Dec 14 12:36:07 PM +00 2026
+total 679M
+-rw-rw-r-- 1 ridha ridha 679M Mar  2  2015 LD2011_2014.txt
+total 163M
+-rw-rw-r-- 1 ridha ridha 119M Dec 13 05:10 consumption_long.csv
+-rw-rw-r-- 1 ridha ridha  44M Dec 13 04:04 selected_consumption.csv
+timestamp,client,energy_kwh
+2011-01-01 00:00:00,MT_366,0.0
+2011-01-01 00:00:00,MT_150,0.0
+2011-01-01 00:00:00,MT_020,0.0
+2011-01-01 00:00:00,MT_010,0.0
+2011-01-01 00:00:00,MT_083,0.0
+2805121 data/processed/consumption_long.csv
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda3        24G   21G  2.1G  91% /

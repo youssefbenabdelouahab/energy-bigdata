@@ -1,0 +1,4 @@
+Local SHA-256:
+8d8b6d4ee7ac2e8ddb7ced8a6cf4c03f45c2c169e74a6238f6a67875ec15ffdc  data/processed/consumption_long.csv
+HDFS SHA-256:
+8d8b6d4ee7ac2e8ddb7ced8a6cf4c03f45c2c169e74a6238f6a67875ec15ffdc  -
