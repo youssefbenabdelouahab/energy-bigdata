@@ -1,0 +1,19 @@
+Local dataset:
+2805121
+HDFS dataset:
+2805121
+HDFS directory structure:
+drwxr-xr-x   - ridha supergroup          0 2026-12-14 12:37 /projects/energy/clean
+-rw-r--r--   1 ridha supergroup  124015259 2026-12-14 12:37 /projects/energy/clean/consumption_long.csv
+drwxr-xr-x   - ridha supergroup          0 2026-12-14 12:37 /projects/energy/output
+drwxr-xr-x   - ridha supergroup          0 2026-12-14 12:20 /projects/energy/platform-test
+drwxr-xr-x   - ridha supergroup          0 2026-12-14 12:19 /projects/energy/platform-test/input
+-rw-r--r--   1 ridha supergroup         33 2026-12-14 12:19 /projects/energy/platform-test/input/input.txt
+drwxr-xr-x   - ridha supergroup          0 2026-12-14 12:20 /projects/energy/platform-test/output
+-rw-r--r--   1 ridha supergroup          0 2026-12-14 12:20 /projects/energy/platform-test/output/_SUCCESS
+-rw-r--r--   1 ridha supergroup         25 2026-12-14 12:20 /projects/energy/platform-test/output/part-r-00000
+drwxr-xr-x   - ridha supergroup          0 2026-12-14 12:37 /projects/energy/raw
+-rw-r--r--   1 ridha supergroup  710998915 2026-12-14 12:37 /projects/energy/raw/LD2011_2014.txt
+Available disk space:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda3        24G   22G  1.3G  95% /

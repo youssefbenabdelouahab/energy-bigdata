@@ -1,0 +1,9 @@
+Creating HDFS directories...
+Uploading original dataset...
+Uploading prepared dataset...
+
+HDFS upload completed successfully.
+Found 1 items
+-rw-r--r--   1 ridha supergroup  710998915 2026-12-14 12:37 /projects/energy/raw/LD2011_2014.txt
+Found 1 items
+-rw-r--r--   1 ridha supergroup  124015259 2026-12-14 12:37 /projects/energy/clean/consumption_long.csv
