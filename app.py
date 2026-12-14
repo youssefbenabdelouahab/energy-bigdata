@@ -1,0 +1,6 @@
+print("=== ENERGY BIG DATA CLI ===")
+print("1. Daily Consumption (J1)")
+print("2. Hourly Peaks (J2)")
+print("3. Top 10 Sites (J3)")
+print("4. Monthly Trend (J4)")
+print("5. Max Peak per Site (J5)")
