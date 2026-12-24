@@ -1,0 +1,19 @@
+body {
+    background-color: #f4f7fb;
+    font-family: Arial, sans-serif;
+}
+
+.job-card {
+    border: none;
+    border-radius: 14px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.job-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1) !important;
+}
+
+footer {
+    font-size: 14px;
+}

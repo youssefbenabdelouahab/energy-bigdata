@@ -1,0 +1,85 @@
+2026-12-24 16:56:10,174 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-12-24 16:56:10,667 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-24 16:56:10,964 WARN mapreduce.JobResourceUploader: Hadoop command-line option parsing not performed. Implement the Tool interface and execute your application with ToolRunner to remedy this.
+2026-12-24 16:56:10,981 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/youssef/.staging/job_1798044633789_0016
+2026-12-24 16:56:11,638 INFO input.FileInputFormat: Total input files to process : 1
+2026-12-24 16:56:11,720 INFO mapreduce.JobSubmitter: number of splits:1
+2026-12-24 16:56:11,858 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1798044633789_0016
+2026-12-24 16:56:11,858 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-24 16:56:11,989 INFO conf.Configuration: resource-types.xml not found
+2026-12-24 16:56:11,989 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-12-24 16:56:12,296 INFO impl.YarnClientImpl: Submitted application application_1798044633789_0016
+2026-12-24 16:56:12,322 INFO mapreduce.Job: The url to track the job: http://legion5.localdomain:8088/proxy/application_1798044633789_0016/
+2026-12-24 16:56:12,322 INFO mapreduce.Job: Running job: job_1798044633789_0016
+2026-12-24 16:56:18,407 INFO mapreduce.Job: Job job_1798044633789_0016 running in uber mode : false
+2026-12-24 16:56:18,408 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-24 16:56:27,484 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-24 16:56:33,511 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-24 16:56:34,522 INFO mapreduce.Job: Job job_1798044633789_0016 completed successfully
+2026-12-24 16:56:34,587 INFO mapreduce.Job: Counters: 55
+	File System Counters
+		FILE: Number of bytes read=157086738
+		FILE: Number of bytes written=236252275
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=124015388
+		HDFS: Number of bytes written=1249828
+		HDFS: Number of read operations=8
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Launched map tasks=1
+		Launched reduce tasks=1
+		Data-local map tasks=1
+		Total time spent by all maps in occupied slots (ms)=6854
+		Total time spent by all reduces in occupied slots (ms)=3268
+		Total time spent by all map tasks (ms)=6854
+		Total time spent by all reduce tasks (ms)=3268
+		Total vcore-milliseconds taken by all map tasks=6854
+		Total vcore-milliseconds taken by all reduce tasks=3268
+		Total megabyte-milliseconds taken by all map tasks=7018496
+		Total megabyte-milliseconds taken by all reduce tasks=3346432
+	Map-Reduce Framework
+		Map input records=2805121
+		Map output records=2805120
+		Map output bytes=72933120
+		Map output materialized bytes=78543366
+		Input split bytes=129
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=29220
+		Reduce shuffle bytes=78543366
+		Reduce input records=2805120
+		Reduce output records=29220
+		Spilled Records=8415360
+		Shuffled Maps =1
+		Failed Shuffles=0
+		Merged Map outputs=1
+		GC time elapsed (ms)=135
+		CPU time spent (ms)=12780
+		Physical memory (bytes) snapshot=655458304
+		Virtual memory (bytes) snapshot=5535059968
+		Total committed heap usage (bytes)=411041792
+		Peak Map Physical memory (bytes)=386260992
+		Peak Map Virtual memory (bytes)=2765606912
+		Peak Reduce Physical memory (bytes)=269197312
+		Peak Reduce Virtual memory (bytes)=2769453056
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	com.energybigdata.J1DailyConsumption$DailyMapper$DataCounters
+		HEADER_ROWS=1
+	File Input Format Counters 
+		Bytes Read=124015259
+	File Output Format Counters 
+		Bytes Written=1249828
+Job: J1
+Status: SUCCESS
+Duration: 26 seconds
+Output: /projects/energy/output/runs/20261224_165602/j1_daily

@@ -1,0 +1,62 @@
+Calculating independent expected results...
+Input headers: 1
+Valid measurements: 2805120
+Invalid records: 0
+
+--- J1 ---
+J1: Expected rows = 29220
+J1: Actual rows   = 29220
+J1: Errors        = 0
+J1: PASS
+
+--- J2 ---
+J2: Expected rows = 24
+J2: Actual rows   = 24
+J2: Errors        = 0
+J2: PASS
+
+--- J3 - 2011 ---
+J3-2011: Expected rows = 10
+J3-2011: Actual rows   = 10
+J3-2011: Errors        = 0
+J3-2011: PASS
+
+--- J3 - 2012 ---
+J3-2012: Expected rows = 10
+J3-2012: Actual rows   = 10
+J3-2012: Errors        = 0
+J3-2012: PASS
+
+--- J3 - 2013 ---
+J3-2013: Expected rows = 10
+J3-2013: Actual rows   = 10
+J3-2013: Errors        = 0
+J3-2013: PASS
+
+--- J3 - 2014 ---
+J3-2014: Expected rows = 10
+J3-2014: Actual rows   = 10
+J3-2014: Errors        = 0
+J3-2014: PASS
+
+--- J4 ---
+J4: Expected rows = 960
+J4: Actual rows   = 960
+J4: Errors        = 0
+J4: PASS
+
+--- J5 ---
+J5: Expected rows = 20
+J5: Actual rows   = 20
+J5: Errors        = 0
+J5: PASS
+
+--- Cross-job consistency ---
+J1 vs J2: difference=0.000050 kWh, tolerance=0.0146320 kWh
+Consistency J1/J2: PASS
+J1 vs J4: difference=0.000058 kWh, tolerance=0.0151000 kWh
+Consistency J1/J4: PASS
+J2 vs J4: difference=0.000008 kWh, tolerance=0.001 kWh
+Consistency J2/J4: PASS
+
+FINAL VALIDATION: PASS

@@ -1,0 +1,83 @@
+2026-12-24 16:03:21,149 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-12-24 16:03:21,546 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-24 16:03:21,792 WARN mapreduce.JobResourceUploader: Hadoop command-line option parsing not performed. Implement the Tool interface and execute your application with ToolRunner to remedy this.
+2026-12-24 16:03:21,810 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/youssef/.staging/job_1798044633789_0015
+2026-12-24 16:03:21,998 INFO input.FileInputFormat: Total input files to process : 1
+2026-12-24 16:03:22,067 INFO mapreduce.JobSubmitter: number of splits:1
+2026-12-24 16:03:22,183 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1798044633789_0015
+2026-12-24 16:03:22,183 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-24 16:03:22,300 INFO conf.Configuration: resource-types.xml not found
+2026-12-24 16:03:22,300 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-12-24 16:03:22,344 INFO impl.YarnClientImpl: Submitted application application_1798044633789_0015
+2026-12-24 16:03:22,362 INFO mapreduce.Job: The url to track the job: http://legion5.localdomain:8088/proxy/application_1798044633789_0015/
+2026-12-24 16:03:22,363 INFO mapreduce.Job: Running job: job_1798044633789_0015
+2026-12-24 16:03:29,441 INFO mapreduce.Job: Job job_1798044633789_0015 running in uber mode : false
+2026-12-24 16:03:29,442 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-24 16:03:37,499 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-24 16:03:42,510 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-24 16:03:43,522 INFO mapreduce.Job: Job job_1798044633789_0015 completed successfully
+2026-12-24 16:03:43,584 INFO mapreduce.Job: Counters: 54
+	File System Counters
+		FILE: Number of bytes read=253640718
+		FILE: Number of bytes written=381082435
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=124015388
+		HDFS: Number of bytes written=887
+		HDFS: Number of read operations=8
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Launched map tasks=1
+		Launched reduce tasks=1
+		Data-local map tasks=1
+		Total time spent by all maps in occupied slots (ms)=5822
+		Total time spent by all reduces in occupied slots (ms)=3049
+		Total time spent by all map tasks (ms)=5822
+		Total time spent by all reduce tasks (ms)=3049
+		Total vcore-milliseconds taken by all map tasks=5822
+		Total vcore-milliseconds taken by all reduce tasks=3049
+		Total megabyte-milliseconds taken by all map tasks=5961728
+		Total megabyte-milliseconds taken by all reduce tasks=3122176
+	Map-Reduce Framework
+		Map input records=2805121
+		Map output records=2805120
+		Map output bytes=121210110
+		Map output materialized bytes=126820356
+		Input split bytes=129
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=20
+		Reduce shuffle bytes=126820356
+		Reduce input records=2805120
+		Reduce output records=20
+		Spilled Records=8415360
+		Shuffled Maps =1
+		Failed Shuffles=0
+		Merged Map outputs=1
+		GC time elapsed (ms)=118
+		CPU time spent (ms)=11080
+		Physical memory (bytes) snapshot=713134080
+		Virtual memory (bytes) snapshot=5543161856
+		Total committed heap usage (bytes)=497025024
+		Peak Map Physical memory (bytes)=346148864
+		Peak Map Virtual memory (bytes)=2765639680
+		Peak Reduce Physical memory (bytes)=366985216
+		Peak Reduce Virtual memory (bytes)=2777522176
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=124015259
+	File Output Format Counters 
+		Bytes Written=887
+Job: J5
+Status: SUCCESS
+Duration: 24 seconds
+Output: /projects/energy/output/runs/20261224_160128/j5_peak_java
