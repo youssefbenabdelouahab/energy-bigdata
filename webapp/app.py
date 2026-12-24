@@ -72,6 +72,7 @@ def home():
     return render_template("index.html", jobs=jobs)
 
 
+
 @app.route("/j1")
 def j1():
     raw_rows = read_csv("j1_daily.csv", 5)
@@ -98,15 +99,42 @@ def j1():
     rows.sort(key=lambda item: (item["date"], item["client"]))
 
     total_consumption = sum(row["total"] for row in rows)
-    average_consumption = total_consumption / len(rows) if rows else 0
+    average_consumption = (
+        total_consumption / len(rows) if rows else 0
+    )
+
+    # Convert dictionaries into lists for results.html
+    results = [
+        [
+            row["client"],
+            row["date"],
+            f'{row["total"]:,.6f}',
+            f'{row["average"]:,.6f}',
+            row["count"]
+        ]
+        for row in rows
+    ]
 
     return render_template(
-        "j1.html",
-        rows=rows,
+        "results.html",
+        job_id="J1",
+        title="Daily Consumption",
+        description="Daily energy consumption for each client.",
+        columns=[
+            "Client",
+            "Date",
+            "Total (kWh)",
+            "Average (kWh)",
+            "Measurements"
+        ],
+        rows=results,
         clients=clients,
         selected_client=selected_client,
-        total_consumption=total_consumption,
-        average_consumption=average_consumption
+        metrics=[
+            ("Records", len(results)),
+            ("Total consumption (kWh)", f"{total_consumption:,.6f}"),
+            ("Average daily consumption (kWh)", f"{average_consumption:,.6f}")
+        ]
     )
 
 
