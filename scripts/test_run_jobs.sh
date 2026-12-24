@@ -19,7 +19,6 @@ mkdir -p \
     "$PROJECT/target" \
     "$PROJECT/data/processed" \
     "$PROJECT/src/main/java/com/energybigdata" \
-    "$PROJECT/src/j5_peak_java" \
     "$MOCK_BIN"
 
 # Use the real automation script in a temporary project.
@@ -38,7 +37,7 @@ do
     touch "$PROJECT/src/main/java/com/energybigdata/$name.java"
 done
 
-touch "$PROJECT/src/j5_peak_java/MaxPeakJob.java"
+touch "$PROJECT/src/main/java/com/energybigdata/J5MaxPeak.java"
 touch "$PROJECT/data/processed/consumption_long.csv"
 
 touch "$PROJECT/scripts/export_results.py"

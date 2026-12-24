@@ -15,7 +15,7 @@ OUTPUT_BASE="/projects/energy/output/runs"
 JAR="$ROOT/target/energy-consumption-analysis-1.0-SNAPSHOT.jar"
 
 JAVA_SRC="$ROOT/src/main/java/com/energybigdata"
-J5_SRC="$ROOT/src/j5_peak_java/MaxPeakJob.java"
+J5_SRC="$JAVA_SRC/J5MaxPeak.java"
 
 # Validate arguments
 if [[ $# -ne 1 ]]; then
@@ -101,23 +101,10 @@ echo "Logs: $LOG_DIR"
 echo "========================================="
 
 # Build Maven project
-echo "Building J1, J2, J3 and J4..."
+echo "Building J1, J2, J3, J4 and J5..."
 
 mvn -o package -DskipTests \
     2>&1 | tee "$LOG_DIR/build_maven.log"
-
-# Compile J5 separately
-echo "Building J5..."
-
-J5_BUILD="$(mktemp -d "$ROOT/target/j5-build.XXXXXX")"
-
-javac -cp "$(hadoop classpath --glob)" \
-    -d "$J5_BUILD" \
-    "$J5_SRC"
-
-J5_JAR="$J5_BUILD/j5_peak.jar"
-
-jar cf "$J5_JAR" -C "$J5_BUILD" .
 
 # Check YARN
 yarn node -list \
@@ -206,8 +193,8 @@ run_job \
 
 # J5 - Maximum peak per site
 run_job \
-    "J5" "$J5_JAR" \
-    "MaxPeakJob" \
+    "J5" "$JAR" \
+    "com.energybigdata.J5MaxPeak" \
     "$HDFS_RUN/j5_peak_java" \
     "$INPUT" "$HDFS_RUN/j5_peak_java"
 # Export all job outputs to normalized CSV files.

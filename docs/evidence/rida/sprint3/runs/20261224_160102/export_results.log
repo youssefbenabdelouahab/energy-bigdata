@@ -1,0 +1,7 @@
+SUCCESS: j1_daily.csv - 29220 records
+SUCCESS: j2_hourly.csv - 24 records
+SUCCESS: j3_top10.csv - 10 records
+SUCCESS: j4_monthly.csv - 960 records
+SUCCESS: j5_peak_java.csv - 20 records
+ALL RESULTS EXPORTED SUCCESSFULLY
+Output directory: /home/ridha/energy-bigdata/data/results/runs/20261224_160102

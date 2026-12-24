@@ -1,0 +1,5 @@
+com/energybigdata/J3Top10Annual.class
+com/energybigdata/J4MonthlyConsumption.class
+com/energybigdata/J1DailyConsumption.class
+com/energybigdata/J5MaxPeak.class
+com/energybigdata/J2HourlyConsumption.class

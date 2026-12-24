@@ -1,0 +1,33 @@
+=========================================
+ENERGY BIG DATA - MAPREDUCE PIPELINE
+Run ID: 20261224_160048
+Selected year: 2014
+Input: /projects/energy/clean/consumption_long.csv
+Output: /projects/energy/output/runs/20261224_160048
+Logs: /tmp/energy-pipeline-test.LaOKTZ/project/docs/evidence/rida/sprint3/runs/20261224_160048
+=========================================
+Building J1, J2, J3, J4 and J5...
+SIMULATED: mvn
+SIMULATED: yarn
+
+STARTING J1
+SIMULATED: J1 SUCCESS
+J1 execution completed.
+Job: J1
+Status: SUCCESS
+Duration: 0 seconds
+Output: /projects/energy/output/runs/20261224_160048/j1_daily
+
+STARTING J2
+SIMULATED: J2 FAILURE
+ERROR: J2 failed. Pipeline stopped.
+
+Pipeline exit code: 1
+Executed jobs:
+com.energybigdata.J1DailyConsumption
+com.energybigdata.J2HourlyConsumption
+
+J3: NOT EXECUTED
+J4: NOT EXECUTED
+J5: NOT EXECUTED
+STOP BEHAVIOR TEST: PASS

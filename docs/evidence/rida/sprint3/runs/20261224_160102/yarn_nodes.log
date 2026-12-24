@@ -1,0 +1,4 @@
+2026-12-24 16:01:08,631 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+Total Nodes:1
+         Node-Id	     Node-State	Node-Http-Address	Number-of-Running-Containers
+hdserver.myguest.virtualbox.org:37149	        RUNNING	hdserver.myguest.virtualbox.org:8042	                           0
