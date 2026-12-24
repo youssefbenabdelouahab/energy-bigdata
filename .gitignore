@@ -6,3 +6,9 @@ data/processed/*.csv
 target/
 __pycache__/
 *.pyc
+
+# Python virtual environments
+webapp/venv/
+
+# Temporary backup files
+*.backup

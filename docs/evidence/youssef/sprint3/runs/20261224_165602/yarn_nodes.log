@@ -1,0 +1,5 @@
+2026-12-24 16:56:08,371 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-12-24 16:56:08,415 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+Total Nodes:1
+         Node-Id	     Node-State	Node-Http-Address	Number-of-Running-Containers
+legion5.localdomain:33065	        RUNNING	legion5.localdomain:8042	                           0

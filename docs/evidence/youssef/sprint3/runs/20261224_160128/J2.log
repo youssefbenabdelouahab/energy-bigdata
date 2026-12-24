@@ -1,0 +1,85 @@
+2026-12-24 16:01:59,441 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-12-24 16:01:59,835 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-24 16:02:00,090 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/youssef/.staging/job_1798044633789_0011
+2026-12-24 16:02:00,283 INFO input.FileInputFormat: Total input files to process : 1
+2026-12-24 16:02:00,362 INFO mapreduce.JobSubmitter: number of splits:1
+2026-12-24 16:02:00,478 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1798044633789_0011
+2026-12-24 16:02:00,478 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-24 16:02:00,584 INFO conf.Configuration: resource-types.xml not found
+2026-12-24 16:02:00,584 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-12-24 16:02:00,630 INFO impl.YarnClientImpl: Submitted application application_1798044633789_0011
+2026-12-24 16:02:00,657 INFO mapreduce.Job: The url to track the job: http://legion5.localdomain:8088/proxy/application_1798044633789_0011/
+2026-12-24 16:02:00,657 INFO mapreduce.Job: Running job: job_1798044633789_0011
+2026-12-24 16:02:07,753 INFO mapreduce.Job: Job job_1798044633789_0011 running in uber mode : false
+2026-12-24 16:02:07,754 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-24 16:02:15,778 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-24 16:02:19,796 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-24 16:02:19,803 INFO mapreduce.Job: Job job_1798044633789_0011 completed successfully
+2026-12-24 16:02:19,871 INFO mapreduce.Job: Counters: 56
+	File System Counters
+		FILE: Number of bytes read=2034
+		FILE: Number of bytes written=626365
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=124015388
+		HDFS: Number of bytes written=863
+		HDFS: Number of read operations=8
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Launched map tasks=1
+		Launched reduce tasks=1
+		Data-local map tasks=1
+		Total time spent by all maps in occupied slots (ms)=5279
+		Total time spent by all reduces in occupied slots (ms)=1549
+		Total time spent by all map tasks (ms)=5279
+		Total time spent by all reduce tasks (ms)=1549
+		Total vcore-milliseconds taken by all map tasks=5279
+		Total vcore-milliseconds taken by all reduce tasks=1549
+		Total megabyte-milliseconds taken by all map tasks=5405696
+		Total megabyte-milliseconds taken by all reduce tasks=1586176
+	Map-Reduce Framework
+		Map input records=2805121
+		Map output records=2805120
+		Map output bytes=53297280
+		Map output materialized bytes=1014
+		Input split bytes=129
+		Combine input records=2805120
+		Combine output records=48
+		Reduce input groups=24
+		Reduce shuffle bytes=1014
+		Reduce input records=48
+		Reduce output records=24
+		Spilled Records=144
+		Shuffled Maps =1
+		Failed Shuffles=0
+		Merged Map outputs=1
+		GC time elapsed (ms)=100
+		CPU time spent (ms)=9920
+		Physical memory (bytes) snapshot=564006912
+		Virtual memory (bytes) snapshot=5535342592
+		Total committed heap usage (bytes)=370147328
+		Peak Map Physical memory (bytes)=357089280
+		Peak Map Virtual memory (bytes)=2773032960
+		Peak Reduce Physical memory (bytes)=206917632
+		Peak Reduce Virtual memory (bytes)=2762309632
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	com.energybigdata.EnergyRecord$DataCounters
+		HEADER_ROWS=1
+		VALID_MEASUREMENTS=2805120
+	File Input Format Counters 
+		Bytes Read=124015259
+	File Output Format Counters 
+		Bytes Written=863
+Job: J2
+Status: SUCCESS
+Duration: 22 seconds
+Output: /projects/energy/output/runs/20261224_160128/j2_hourly
