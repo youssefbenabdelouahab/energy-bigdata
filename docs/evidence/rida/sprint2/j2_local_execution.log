@@ -1,0 +1,168 @@
+2026-12-24 06:22:07,767 INFO input.FileInputFormat: Total input files to process : 1
+2026-12-24 06:22:07,792 INFO mapreduce.JobSubmitter: number of splits:1
+2026-12-24 06:22:07,960 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_local763313254_0001
+2026-12-24 06:22:07,961 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-24 06:22:08,070 INFO mapreduce.Job: The url to track the job: http://localhost:8080/
+2026-12-24 06:22:08,071 INFO mapreduce.Job: Running job: job_local763313254_0001
+2026-12-24 06:22:08,075 INFO mapred.LocalJobRunner: OutputCommitter set in config null
+2026-12-24 06:22:08,094 INFO output.PathOutputCommitterFactory: No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-24 06:22:08,096 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 2
+2026-12-24 06:22:08,096 INFO output.FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-24 06:22:08,097 INFO mapred.LocalJobRunner: OutputCommitter is org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+2026-12-24 06:22:08,148 INFO mapred.LocalJobRunner: Waiting for map tasks
+2026-12-24 06:22:08,148 INFO mapred.LocalJobRunner: Starting task: attempt_local763313254_0001_m_000000_0
+2026-12-24 06:22:08,175 INFO output.PathOutputCommitterFactory: No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-24 06:22:08,175 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 2
+2026-12-24 06:22:08,175 INFO output.FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-24 06:22:08,212 INFO mapred.Task:  Using ResourceCalculatorProcessTree : [ ]
+2026-12-24 06:22:08,222 INFO mapred.MapTask: Processing split: file:/home/ridha/energy-bigdata/data/test/sample_test.csv:0+702
+2026-12-24 06:22:08,339 INFO mapred.MapTask: (EQUATOR) 0 kvi 26214396(104857584)
+2026-12-24 06:22:08,339 INFO mapred.MapTask: mapreduce.task.io.sort.mb: 100
+2026-12-24 06:22:08,339 INFO mapred.MapTask: soft limit at 83886080
+2026-12-24 06:22:08,339 INFO mapred.MapTask: bufstart = 0; bufvoid = 104857600
+2026-12-24 06:22:08,339 INFO mapred.MapTask: kvstart = 26214396; length = 6553600
+2026-12-24 06:22:08,346 INFO mapred.MapTask: Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-24 06:22:08,377 INFO mapred.LocalJobRunner: 
+2026-12-24 06:22:08,378 INFO mapred.MapTask: Starting flush of map output
+2026-12-24 06:22:08,378 INFO mapred.MapTask: Spilling map output
+2026-12-24 06:22:08,378 INFO mapred.MapTask: bufstart = 0; bufend = 304; bufvoid = 104857600
+2026-12-24 06:22:08,378 INFO mapred.MapTask: kvstart = 26214396(104857584); kvend = 26214336(104857344); length = 61/6553600
+2026-12-24 06:22:08,392 INFO mapred.MapTask: Finished spill 0
+2026-12-24 06:22:08,405 INFO mapred.Task: Task:attempt_local763313254_0001_m_000000_0 is done. And is in the process of committing
+2026-12-24 06:22:08,413 INFO mapred.LocalJobRunner: map
+2026-12-24 06:22:08,414 INFO mapred.Task: Task 'attempt_local763313254_0001_m_000000_0' done.
+2026-12-24 06:22:08,425 INFO mapred.Task: Final Counters for attempt_local763313254_0001_m_000000_0: Counters: 22
+	File System Counters
+		FILE: Number of bytes read=17571
+		FILE: Number of bytes written=731647
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Map input records=23
+		Map output records=16
+		Map output bytes=304
+		Map output materialized bytes=69
+		Input split bytes=122
+		Combine input records=16
+		Combine output records=3
+		Spilled Records=3
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=9
+		Total committed heap usage (bytes)=206569472
+	com.energybigdata.EnergyRecord$DataCounters
+		HEADER_ROWS=1
+		INVALID_MEASUREMENTS=3
+		MALFORMED_ROWS=3
+		VALID_MEASUREMENTS=16
+	File Input Format Counters 
+		Bytes Read=702
+2026-12-24 06:22:08,426 INFO mapred.LocalJobRunner: Finishing task: attempt_local763313254_0001_m_000000_0
+2026-12-24 06:22:08,427 INFO mapred.LocalJobRunner: map task executor complete.
+2026-12-24 06:22:08,433 INFO mapred.LocalJobRunner: Waiting for reduce tasks
+2026-12-24 06:22:08,434 INFO mapred.LocalJobRunner: Starting task: attempt_local763313254_0001_r_000000_0
+2026-12-24 06:22:08,444 INFO output.PathOutputCommitterFactory: No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-24 06:22:08,445 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 2
+2026-12-24 06:22:08,445 INFO output.FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-24 06:22:08,445 INFO mapred.Task:  Using ResourceCalculatorProcessTree : [ ]
+2026-12-24 06:22:08,448 INFO mapred.ReduceTask: Using ShuffleConsumerPlugin: org.apache.hadoop.mapreduce.task.reduce.Shuffle@5d8427f2
+2026-12-24 06:22:08,450 WARN impl.MetricsSystemImpl: JobTracker metrics system already initialized!
+2026-12-24 06:22:08,473 INFO reduce.MergeManagerImpl: MergerManager: memoryLimit=367001600, maxSingleShuffleLimit=91750400, mergeThreshold=242221072, ioSortFactor=10, memToMemMergeOutputsThreshold=10
+2026-12-24 06:22:08,476 INFO reduce.EventFetcher: attempt_local763313254_0001_r_000000_0 Thread started: EventFetcher for fetching Map Completion Events
+2026-12-24 06:22:08,514 INFO reduce.LocalFetcher: localfetcher#1 about to shuffle output of map attempt_local763313254_0001_m_000000_0 decomp: 65 len: 69 to MEMORY
+2026-12-24 06:22:08,520 INFO reduce.InMemoryMapOutput: Read 65 bytes from map-output for attempt_local763313254_0001_m_000000_0
+2026-12-24 06:22:08,522 INFO reduce.MergeManagerImpl: closeInMemoryFile -> map-output of size: 65, inMemoryMapOutputs.size() -> 1, commitMemory -> 0, usedMemory ->65
+2026-12-24 06:22:08,526 INFO reduce.EventFetcher: EventFetcher is interrupted.. Returning
+2026-12-24 06:22:08,529 INFO mapred.LocalJobRunner: 1 / 1 copied.
+2026-12-24 06:22:08,529 INFO reduce.MergeManagerImpl: finalMerge called with 1 in-memory map-outputs and 0 on-disk map-outputs
+2026-12-24 06:22:08,535 INFO mapred.Merger: Merging 1 sorted segments
+2026-12-24 06:22:08,535 INFO mapred.Merger: Down to the last merge-pass, with 1 segments left of total size: 60 bytes
+2026-12-24 06:22:08,538 INFO reduce.MergeManagerImpl: Merged 1 segments, 65 bytes to disk to satisfy reduce memory limit
+2026-12-24 06:22:08,538 INFO reduce.MergeManagerImpl: Merging 1 files, 69 bytes from disk
+2026-12-24 06:22:08,539 INFO reduce.MergeManagerImpl: Merging 0 segments, 0 bytes from memory into reduce
+2026-12-24 06:22:08,539 INFO mapred.Merger: Merging 1 sorted segments
+2026-12-24 06:22:08,541 INFO mapred.Merger: Down to the last merge-pass, with 1 segments left of total size: 60 bytes
+2026-12-24 06:22:08,542 INFO mapred.LocalJobRunner: 1 / 1 copied.
+2026-12-24 06:22:08,548 INFO Configuration.deprecation: mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-24 06:22:08,552 INFO mapred.Task: Task:attempt_local763313254_0001_r_000000_0 is done. And is in the process of committing
+2026-12-24 06:22:08,553 INFO mapred.LocalJobRunner: 1 / 1 copied.
+2026-12-24 06:22:08,553 INFO mapred.Task: Task attempt_local763313254_0001_r_000000_0 is allowed to commit now
+2026-12-24 06:22:08,555 INFO output.FileOutputCommitter: Saved output of task 'attempt_local763313254_0001_r_000000_0' to file:/tmp/energy-j2.foPfre/output
+2026-12-24 06:22:08,556 INFO mapred.LocalJobRunner: reduce > reduce
+2026-12-24 06:22:08,557 INFO mapred.Task: Task 'attempt_local763313254_0001_r_000000_0' done.
+2026-12-24 06:22:08,557 INFO mapred.Task: Final Counters for attempt_local763313254_0001_r_000000_0: Counters: 24
+	File System Counters
+		FILE: Number of bytes read=17741
+		FILE: Number of bytes written=731799
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=3
+		Reduce shuffle bytes=69
+		Reduce input records=3
+		Reduce output records=3
+		Spilled Records=3
+		Shuffled Maps =1
+		Failed Shuffles=0
+		Merged Map outputs=1
+		GC time elapsed (ms)=0
+		Total committed heap usage (bytes)=206569472
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Output Format Counters 
+		Bytes Written=83
+2026-12-24 06:22:08,557 INFO mapred.LocalJobRunner: Finishing task: attempt_local763313254_0001_r_000000_0
+2026-12-24 06:22:08,557 INFO mapred.LocalJobRunner: reduce task executor complete.
+2026-12-24 06:22:09,108 INFO mapreduce.Job: Job job_local763313254_0001 running in uber mode : false
+2026-12-24 06:22:09,109 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-24 06:22:09,112 INFO mapreduce.Job: Job job_local763313254_0001 completed successfully
+2026-12-24 06:22:09,138 INFO mapreduce.Job: Counters: 34
+	File System Counters
+		FILE: Number of bytes read=35312
+		FILE: Number of bytes written=1463446
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Map input records=23
+		Map output records=16
+		Map output bytes=304
+		Map output materialized bytes=69
+		Input split bytes=122
+		Combine input records=16
+		Combine output records=3
+		Reduce input groups=3
+		Reduce shuffle bytes=69
+		Reduce input records=3
+		Reduce output records=3
+		Spilled Records=6
+		Shuffled Maps =1
+		Failed Shuffles=0
+		Merged Map outputs=1
+		GC time elapsed (ms)=9
+		Total committed heap usage (bytes)=413138944
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	com.energybigdata.EnergyRecord$DataCounters
+		HEADER_ROWS=1
+		INVALID_MEASUREMENTS=3
+		MALFORMED_ROWS=3
+		VALID_MEASUREMENTS=16
+	File Input Format Counters 
+		Bytes Read=702
+	File Output Format Counters 
+		Bytes Written=83
