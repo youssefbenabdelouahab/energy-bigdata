@@ -1,3 +1,5 @@
+package com.energybigdata;
+
 import java.io.IOException;
 import org.apache.hadoop.conf.Configuration;
 import org.apache.hadoop.fs.Path;
@@ -9,7 +11,7 @@ import org.apache.hadoop.mapreduce.Reducer;
 import org.apache.hadoop.mapreduce.lib.input.FileInputFormat;
 import org.apache.hadoop.mapreduce.lib.output.FileOutputFormat;
 
-public class MaxPeakJob {
+public class J5MaxPeak {
 
     public enum DataCounters {
         INVALID_LINES
@@ -91,13 +93,13 @@ public class MaxPeakJob {
     // Driver
     public static void main(String[] args) throws Exception {
         if (args.length != 2) {
-            System.err.println("Usage: MaxPeakJob <input path> <output path>");
+            System.err.println("Usage: J5MaxPeak <input path> <output path>");
             System.exit(-1);
         }
 
         Configuration conf = new Configuration();
         Job job = Job.getInstance(conf, "J5 Max Peak Per Site");
-        job.setJarByClass(MaxPeakJob.class);
+        job.setJarByClass(J5MaxPeak.class);
 
         job.setMapperClass(PeakMapper.class);
         job.setReducerClass(PeakReducer.class);
