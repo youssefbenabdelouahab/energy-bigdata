@@ -1,0 +1,21 @@
+Calculating independent expected results...
+Input headers: 1
+Valid measurements: 2805120
+Invalid records: 0
+
+--- J2 ---
+Mismatch ('00',): expected=6721927.05657665571867521, actual=9999999.000000
+J2: Expected rows = 24
+J2: Actual rows   = 24
+J2: Errors        = 1
+J2: FAIL
+
+--- J4 ---
+J4: Expected rows = 960
+J4: Actual rows   = 960
+J4: Errors        = 0
+J4: PASS
+
+--- Cross-job consistency ---
+
+FINAL VALIDATION: FAIL

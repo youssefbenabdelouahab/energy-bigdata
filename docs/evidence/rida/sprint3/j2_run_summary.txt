@@ -1,0 +1,12 @@
+Job: J2 - Hourly Energy Consumption
+Application ID: application_1798117775857_0001
+Job ID: job_1798117775857_0001
+Client start: 2026-12-24T13:17:14+00:00
+Client end: 2026-12-24T13:17:44+00:00
+Client duration: 30 seconds
+Hadoop exit code: 0
+Input records: 2805121
+Valid measurements: 2805120
+Output records: 24
+Source: original terminal execution output
+Note: The initial client log was not saved due to a directory path mismatch.

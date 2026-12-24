@@ -1,0 +1,7 @@
+J2 rows: 24
+J4 rows: 960
+J2 total: 238679951.881459 kWh
+J4 total: 238679951.881467 kWh
+Absolute difference: 0.000008 kWh
+Tolerance: 0.001 kWh
+Consistency test: PASS
