@@ -1,0 +1,27 @@
+2026-12-24 14:02:29,002 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-24 14:02:29,334 INFO conf.Configuration: resource-types.xml not found
+2026-12-24 14:02:29,334 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+Application Report : 
+	Application-Id : application_1798117775857_0002
+	Application-Name : J4 - Monthly Energy Consumption per Site
+	Application-Type : MAPREDUCE
+	User : ridha
+	Queue : root.default
+	Application Priority : 0
+	Start-Time : 1798120662637
+	Finish-Time : 1798120686555
+	Progress : 100%
+	State : FINISHED
+	Final-State : SUCCEEDED
+	Tracking-URL : http://hdserver.myguest.virtualbox.org:19888/jobhistory/job/job_1798117775857_0002
+	RPC Port : 36507
+	AM Host : hdserver.myguest.virtualbox.org
+	Aggregate Resource Allocation : 75403 MB-seconds, 43 vcore-seconds
+	Aggregate Resource Preempted : 0 MB-seconds, 0 vcore-seconds
+	Log Aggregation Status : DISABLED
+	Diagnostics : 
+	Unmanaged Application : false
+	Application Node Label Expression : <Not set>
+	AM container Node Label Expression : <DEFAULT_PARTITION>
+	TimeoutType : LIFETIME	ExpiryTime : UNLIMITED	RemainingTime : -1seconds
+
